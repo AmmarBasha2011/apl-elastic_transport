@@ -1,0 +1,20 @@
+{
+  "name": "elastic_transport",
+  "package": "elastic-transport",
+  "version": "1.0.0",
+  "title": "مكتبة elastic_transport للغة APL",
+  "description": "مكتبة elastic_transport للغة APL. كلمات عربية للغة APL تلف حزمة elastic_transport.",
+  "entry": "elastic_transport_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "elastic-transport"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "elastic_transport"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-elastic_transport"
+}
